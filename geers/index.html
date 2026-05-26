@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Das Signal War Da — GEERS CRM Reactivation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    :root {
+      --green: #6DC430;
+      --dark: #111111;
+      --mid: #1a1a1a;
+      --off-white: #f5f5f3;
+      --grey-text: #888;
+    }
+
+    .reveal {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      overflow: hidden;
+    }
+
+    .reveal .slides {
+      overflow: hidden;
+    }
+
+    .reveal h1, .reveal h2, .reveal h3 {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      text-transform: none;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .reveal section {
+      text-align: left;
+      padding: 0;
+      top: 0 !important;
+    }
+
+    /* ── SLIDE 1: TITLE ─────────────────────────────────────────── */
+    .slide-title {
+      background: var(--dark);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 80px 100px;
+      position: relative;
+      overflow: hidden;
+      box-sizing: border-box;
+    }
+
+    .waveform {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 0 60px;
+      box-sizing: border-box;
+      opacity: 0.35;
+    }
+
+    .waveform-bar {
+      flex: 1;
+      border-radius: 2px;
+      animation: wave 1.8s ease-in-out infinite alternate;
+    }
+
+    @keyframes wave {
+      0%   { transform: scaleY(0.15); }
+      100% { transform: scaleY(1); }
+    }
+
+    .slide-title h1 {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 96px;
+      color: #fff;
+      margin: 0 0 16px 0;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      position: relative;
+      z-index: 2;
+    }
+
+    .slide-title .subtitle {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--green);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .slide-title .byline {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      color: #555;
+      font-weight: 400;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ── SLIDE 2: SITUATION ─────────────────────────────────────── */
+    .slide-situation {
+      background: var(--off-white);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 100px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .slide-situation .eyebrow {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--grey-text);
+      margin-bottom: 40px;
+    }
+
+    .slide-situation h2 {
+      font-size: 72px;
+      color: #111;
+      margin: 0 0 32px 0;
+      line-height: 1.02;
+    }
+
+    .slide-situation h2 em {
+      font-style: normal;
+      color: var(--green);
+    }
+
+    .slide-situation .punchline {
+      font-size: 22px;
+      font-weight: 500;
+      color: #333;
+      max-width: 680px;
+      line-height: 1.5;
+      border-left: 3px solid var(--green);
+      padding-left: 20px;
+      margin-top: 24px;
+    }
+
+    /* ── SLIDE 3: INSIGHT ───────────────────────────────────────── */
+    .slide-insight {
+      background: var(--dark);
+      width: 1280px;
+      height: 720px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .insight-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 70px 60px 70px 100px;
+    }
+
+    .insight-seven {
+      font-family: 'Syne', sans-serif;
+      font-size: 190px;
+      font-weight: 800;
+      color: var(--green);
+      line-height: 0.85;
+      letter-spacing: -0.05em;
+    }
+
+    .insight-jahre {
+      font-family: 'Syne', sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      color: #fff;
+      margin-top: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .insight-sub {
+      font-size: 14px;
+      font-weight: 400;
+      color: #555;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+
+    .insight-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 70px 100px 70px 60px;
+      border-left: 1px solid #222;
+    }
+
+    .insight-quote {
+      font-size: 18px;
+      font-weight: 400;
+      color: #aaa;
+      line-height: 1.7;
+      font-style: italic;
+    }
+
+    .insight-quote span {
+      border-left: 2px solid var(--green);
+      padding-left: 24px;
+      display: block;
+    }
+
+    /* ── SLIDE 4: ASSUMPTIONS ───────────────────────────────────── */
+    .slide-assumptions {
+      background: var(--off-white);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 100px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .slide-assumptions .eyebrow {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--grey-text);
+      margin-bottom: 48px;
+    }
+
+    .assumptions-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border-left: 2px solid var(--green);
+      padding-left: 32px;
+      max-width: 760px;
+    }
+
+    .assumption-item {
+      display: flex;
+      flex-direction: column;
+      padding: 18px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .assumption-item:last-child {
+      border-bottom: none;
+    }
+
+    .assumption-item strong {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: #111;
+    }
+
+    .assumption-item span {
+      font-size: 15px;
+      color: #777;
+      margin-top: 3px;
+    }
+
+    /* ── SLIDE 5: CAMPAIGN OVERVIEW (white) ─────────────────────── */
+    .slide-overview {
+      background: var(--off-white);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 100px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .slide-overview .eyebrow {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--grey-text);
+      margin-bottom: 48px;
+    }
+
+    .touchpoints {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      border-left: 2px solid var(--green);
+      padding-left: 32px;
+    }
+
+    .tp-row {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      align-items: baseline;
+      padding: 20px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .tp-row:first-child {
+      border-top: 1px solid #ddd;
+    }
+
+    .tp-label {
+      font-family: 'Syne', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--green);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .tp-text {
+      font-family: 'Syne', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: #111;
+      line-height: 1.1;
+    }
+
+    .tp-desc {
+      font-size: 14px;
+      color: #888;
+      font-weight: 400;
+      margin-top: 4px;
+    }
+
+    .overview-punchline {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--green);
+      margin-top: 40px;
+      letter-spacing: 0.01em;
+      padding-left: 34px;
+    }
+
+    /* ── SLIDES 6 & 8: SPLIT LAYOUTS ────────────────────────────── */
+    .slide-split {
+      width: 1280px;
+      height: 720px;
+      display: grid;
+      grid-template-columns: 460px 1fr;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .split-left-dark {
+      background: var(--dark);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 52px;
+      overflow: hidden;
+    }
+
+    .split-left-dark .tp-badge {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 24px;
+    }
+
+    .split-left-dark h3 {
+      font-size: 44px;
+      color: #fff;
+      margin: 0 0 28px 0;
+      line-height: 1.05;
+    }
+
+    .split-left-dark .panel-line {
+      font-size: 16px;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+
+    .split-right-light {
+      background: #eeeeec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* ── EMAIL MOCKUP WRAPPER ────────────────────────────────────── */
+    .email-clip {
+      overflow: hidden;
+      max-height: 430px;
+      width: 276px; /* 600 * 0.46 */
+      flex-shrink: 0;
+    }
+
+    .email-scale-wrapper {
+      width: 600px;
+      transform: scale(0.46);
+      transform-origin: top left;
+    }
+
+    /* ── SLIDE 7: TOUCHPOINT 2 (SMS) ─────────────────────────────── */
+    .slide-sms {
+      background: var(--dark);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 80px 200px;
+      box-sizing: border-box;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .sms-badge {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 48px;
+    }
+
+    .sms-text {
+      font-family: 'Syne', sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.3;
+      max-width: 860px;
+    }
+
+    .sms-text em {
+      font-style: normal;
+      color: var(--green);
+    }
+
+    .sms-footnote {
+      font-size: 18px;
+      font-weight: 500;
+      color: #444;
+      margin-top: 52px;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── SLIDE 8: TOUCHPOINT 3 LAYOUT ──────────────────────────── */
+    .slide-tp3 {
+      width: 1280px;
+      height: 720px;
+      display: grid;
+      grid-template-columns: 460px 1fr;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .tp3-left {
+      background: var(--mid);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 52px;
+      overflow: hidden;
+    }
+
+    .tp3-left .tp-badge {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 24px;
+    }
+
+    .tp3-left h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 44px;
+      font-weight: 800;
+      color: #fff;
+      margin: 0 0 28px 0;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      text-transform: none;
+    }
+
+    .tp3-left .panel-line {
+      font-size: 16px;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 6px;
+    }
+
+    .tp3-right {
+      background: #eeeeec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* ── SLIDE 9: KPIs + WORKFLOW ───────────────────────────────── */
+    .slide-kpis {
+      background: var(--off-white);
+      width: 1280px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 100px;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .slide-kpis .eyebrow {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--grey-text);
+      margin-bottom: 40px;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+      border-top: 1px solid #ddd;
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 52px;
+    }
+
+    .kpi-item {
+      padding: 28px 0;
+      border-right: 1px solid #ddd;
+    }
+
+    .kpi-item:last-child {
+      border-right: none;
+      padding-left: 40px;
+    }
+
+    .kpi-item:nth-child(2) {
+      padding-left: 40px;
+    }
+
+    .kpi-value {
+      font-family: 'Syne', sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      color: var(--green);
+      line-height: 1;
+    }
+
+    .kpi-label {
+      font-size: 14px;
+      color: #0c1118;
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    .workflow-label {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--grey-text);
+      margin-bottom: 20px;
+    }
+
+    .workflow {
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+
+    .wf-node {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wf-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .wf-dot.trigger {
+      width: 14px;
+      height: 14px;
+    }
+
+    .wf-node-label {
+      font-size: 12px;
+      color: #0c1118;
+      text-align: center;
+      max-width: 90px;
+    }
+
+    .wf-line {
+      flex: 1;
+      height: 1px;
+      background: #ccc;
+      margin-bottom: 22px;
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- ── SLIDE 1: TITLE ─────────────────────────────────────── -->
+    <section>
+      <div class="slide-title">
+        <div class="waveform" id="waveform"></div>
+        <div class="subtitle">GEERS CRM Reactivation Campaign</div>
+        <h1>Das Signal<br>War Da.</h1>
+        <div class="byline">David Zavala · CRM Strategy</div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 2: THE SITUATION ─────────────────────────────── -->
+    <section>
+      <div class="slide-situation">
+        <div class="eyebrow">The Situation</div>
+        <h2>Qualified leads.<br><em>Unreachable</em> by phone.</h2>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 3: THE INSIGHT ───────────────────────────────── -->
+    <section>
+      <div class="slide-insight">
+        <div class="insight-left">
+          <div class="insight-seven">7</div>
+          <div class="insight-jahre">Jahre</div>
+          <div class="insight-sub">average time between first hearing<br>symptoms and first consultation</div>
+        </div>
+        <div class="insight-right">
+          <div class="insight-quote">
+            <span>
+              "The biggest barrier to hearing care is not cost or stigma —
+              it is the inertia of postponement. Someone who has already
+              taken the step to fill out a questionnaire has overcome the
+              hardest part of that barrier."
+              <br><br>
+              <small style="color:#444; font-style:normal; font-size:13px;">— Audibene market research, hearing care behavior</small>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 4: ASSUMPTIONS ───────────────────────────────── -->
+    <section>
+      <div class="slide-assumptions">
+        <div class="eyebrow">Campaign Assumptions</div>
+        <div class="assumptions-list">
+          <div class="assumption-item">
+            <strong>Phone is the friction point, not the solution</strong>
+            <span>Unknown numbers trigger avoidance behavior in this age group</span>
+          </div>
+          <div class="assumption-item">
+            <strong>Self-scheduling restores control to the lead</strong>
+            <span>A booking link removes the need to answer a call from a stranger</span>
+          </div>
+          <div class="assumption-item">
+            <strong>Insurance framing reduces perceived cost barrier</strong>
+            <span>Many leads underestimate their statutory coverage entitlements</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 5: CAMPAIGN OVERVIEW (white) ────────────────── -->
+    <section>
+      <div class="slide-overview">
+        <div class="eyebrow">Campaign Structure</div>
+        <div class="touchpoints">
+          <div class="tp-row">
+            <div>
+              <div class="tp-label">Day 1 · Email</div>
+            </div>
+            <div>
+              <div class="tp-text">The Signal</div>
+              <div class="tp-desc">Personal, direct reactivation — acknowledge the silence, offer a booking link</div>
+            </div>
+          </div>
+          <div class="tp-row">
+            <div>
+              <div class="tp-label">Day 4 · SMS</div>
+            </div>
+            <div>
+              <div class="tp-text">The Nudge</div>
+              <div class="tp-desc">Two sentences. One link. No pressure — just a door left open</div>
+            </div>
+          </div>
+          <div class="tp-row">
+            <div>
+              <div class="tp-label">Day 8 · Email</div>
+            </div>
+            <div>
+              <div class="tp-text">The Reminder</div>
+              <div class="tp-desc">Different angle. Remove the cost barrier quietly. Same link.</div>
+            </div>
+          </div>
+        </div>
+        <div class="overview-punchline">A booking link, not a phone number.</div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 6: TOUCHPOINT 1 — EMAIL ─────────────────────── -->
+    <section>
+      <div class="slide-split">
+        <div class="split-left-dark">
+          <div class="tp-badge">Touchpoint 1 · Day 1 · Email</div>
+          <h3>The Signal</h3>
+          <p class="panel-line">Sent within 48 hours of the last failed call attempt.</p>
+          <p class="panel-line">Warm. Direct. No phone number.</p>
+        </div>
+        <div class="split-right-light">
+          <div class="email-clip">
+            <div class="email-scale-wrapper">
+              <!-- Email 1 — minimal CRM aesthetic, inline styles -->
+              <div style="font-family:Arial,sans-serif; background:#ffffff; width:600px; border:1px solid #e0e0e0; box-sizing:border-box;">
+                <div style="height:4px; background:#6DC430;"></div>
+                <div style="padding:18px 32px; background:#f5f5f5; border-bottom:1px solid #e8e8e8; display:flex; align-items:center;">
+                  <span style="font-family:Arial,sans-serif; font-weight:900; font-size:20px; color:#1a1a1a; letter-spacing:-0.02em;">GEERS</span>
+                </div>
+                <div style="padding:16px 32px 0 32px; font-size:11px; color:#bbbbbb; letter-spacing:0.1em; text-transform:uppercase;">Subject</div>
+                <div style="padding:5px 32px 18px 32px; font-size:16px; font-weight:700; color:#1a1a1a; border-bottom:1px solid #f2f2f2;">We tried reaching you</div>
+                <div style="padding:28px 32px 0 32px;">
+                  <div style="font-size:15px; color:#222222; margin-bottom:16px; font-weight:600;">Hi David,</div>
+                  <div style="font-size:15px; color:#444444; line-height:1.7; margin-bottom:16px;">
+                    We tried reaching you recently about the free hearing check you signed up for.
+                  </div>
+                  <div style="font-size:15px; color:#444444; line-height:1.7; margin-bottom:28px;">
+                    If you'd still like to come by, you can book an appointment directly here.
+                  </div>
+                  <div style="border-top:1px solid #e8e8e8; margin-bottom:24px;"></div>
+                  <div style="text-align:center; padding-bottom:28px;">
+                    <a href="#" style="display:inline-block; background:#6DC430; color:#ffffff; font-size:14px; font-weight:700; padding:13px 34px; border-radius:4px; text-decoration:none; letter-spacing:0.02em;">Choose appointment →</a>
+                  </div>
+                </div>
+                <div style="background:#f8f8f8; border-top:1px solid #eeeeee; padding:14px 32px; font-size:11px; color:#999999; line-height:1.5;">
+                  GEERS Hörakustik GmbH &nbsp;·&nbsp; <a href="#" style="color:#999999; text-decoration:underline;">Unsubscribe</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 7: TOUCHPOINT 2 — SMS ───────────────────────── -->
+    <section>
+      <div class="slide-sms">
+        <div class="sms-badge">Touchpoint 2 · Day 4 · SMS</div>
+        <div class="sms-text">
+          "Hallo [Vorname] — we sent you an email a few days ago.
+          Your free hearing check is just one click away:
+          <em>[booking link]</em>"
+        </div>
+        <div class="sms-footnote">2 sentences.&nbsp;&nbsp;1 link.</div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 8: TOUCHPOINT 3 — EMAIL 2 ───────────────────── -->
+    <section>
+      <div class="slide-tp3">
+        <div class="tp3-left">
+          <div class="tp-badge">Touchpoint 3 · Day 8 · Email</div>
+          <h3>The Reminder</h3>
+          <p class="panel-line">Different angle. Same link.</p>
+          <p class="panel-line">Remove the cost barrier quietly.</p>
+        </div>
+        <div class="tp3-right">
+          <div class="email-clip">
+            <div class="email-scale-wrapper">
+              <!-- Email 2 — even calmer, inline styles -->
+              <div style="font-family:Arial,sans-serif; background:#ffffff; width:600px; border:1px solid #e0e0e0; box-sizing:border-box;">
+                <div style="height:4px; background:#6DC430;"></div>
+                <div style="padding:18px 32px; background:#f5f5f5; border-bottom:1px solid #e8e8e8; display:flex; align-items:center;">
+                  <span style="font-family:Arial,sans-serif; font-weight:900; font-size:20px; color:#1a1a1a; letter-spacing:-0.02em;">GEERS</span>
+                </div>
+                <div style="padding:16px 32px 0 32px; font-size:11px; color:#bbbbbb; letter-spacing:0.1em; text-transform:uppercase;">Subject</div>
+                <div style="padding:5px 32px 18px 32px; font-size:16px; font-weight:700; color:#1a1a1a; border-bottom:1px solid #f2f2f2;">You can still book your hearing check</div>
+                <div style="padding:28px 32px 0 32px;">
+                  <div style="font-size:15px; color:#222222; margin-bottom:16px; font-weight:600;">Hi David,</div>
+                  <div style="font-size:15px; color:#444444; line-height:1.7; margin-bottom:16px;">
+                    Just leaving you the link here in case you still want to book your free hearing check at GEERS.
+                  </div>
+                  <div style="font-size:15px; color:#444444; line-height:1.7; margin-bottom:28px;">
+                    Many hearing solutions are partially covered by public health insurance, depending on your hearing needs.
+                  </div>
+                  <div style="border-top:1px solid #e8e8e8; margin-bottom:24px;"></div>
+                  <div style="text-align:center; padding-bottom:28px;">
+                    <a href="#" style="display:inline-block; background:#6DC430; color:#ffffff; font-size:14px; font-weight:700; padding:13px 34px; border-radius:4px; text-decoration:none; letter-spacing:0.02em;">Book appointment →</a>
+                  </div>
+                </div>
+                <div style="background:#f8f8f8; border-top:1px solid #eeeeee; padding:14px 32px; font-size:11px; color:#999999; line-height:1.5;">
+                  GEERS Hörakustik GmbH &nbsp;·&nbsp; <a href="#" style="color:#999999; text-decoration:underline;">Unsubscribe</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SLIDE 9: KPIs + WORKFLOW ──────────────────────────── -->
+    <section>
+      <div class="slide-kpis">
+        <div class="eyebrow">Measurement &amp; Automation</div>
+        <div class="kpi-row">
+          <div class="kpi-item">
+            <div class="kpi-value">&gt; 25%</div>
+            <div class="kpi-label">Email open rate target<br><span style="color:#888;">vs ~20% industry avg</span></div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-value">&gt; 5%</div>
+            <div class="kpi-label">Booking link click-through<br><span style="color:#888;">per touchpoint</span></div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-value">&gt; 15%</div>
+            <div class="kpi-label">Reactivation rate<br><span style="color:#888;">leads → store appointment</span></div>
+          </div>
+        </div>
+        <div class="workflow-label">Brevo Automation Workflow</div>
+        <div class="workflow">
+          <div class="wf-node">
+            <div class="wf-dot trigger"></div>
+            <div class="wf-node-label">Lead enters segment<br>"Phone unreachable"</div>
+          </div>
+          <div class="wf-line"></div>
+          <div class="wf-node">
+            <div class="wf-dot"></div>
+            <div class="wf-node-label">Day 1<br>Email 1 sent</div>
+          </div>
+          <div class="wf-line"></div>
+          <div class="wf-node">
+            <div class="wf-dot"></div>
+            <div class="wf-node-label">Day 4<br>SMS sent</div>
+          </div>
+          <div class="wf-line"></div>
+          <div class="wf-node">
+            <div class="wf-dot"></div>
+            <div class="wf-node-label">Day 8<br>Email 2 sent</div>
+          </div>
+          <div class="wf-line"></div>
+          <div class="wf-node">
+            <div class="wf-dot" style="background:#6DC430; opacity:0.35;"></div>
+            <div class="wf-node-label">Booking link clicked → exit flow</div>
+          </div>
+          <div class="wf-line"></div>
+          <div class="wf-node">
+            <div class="wf-dot" style="background:#bbb;"></div>
+            <div class="wf-node-label">No action → mark for manual review</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /.slides -->
+</div><!-- /.reveal -->
+
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    width: 1280,
+    height: 720,
+    margin: 0,
+    minScale: 0.2,
+    maxScale: 2.0,
+    center: false,
+    transition: 'fade',
+    controls: true,
+    progress: true,
+    hash: true,
+    embedded: false,
+  });
+
+  // Build animated waveform for slide 1
+  (function () {
+    var container = document.getElementById('waveform');
+    if (!container) return;
+    var count = 80;
+    for (var i = 0; i < count; i++) {
+      var bar = document.createElement('div');
+      bar.className = 'waveform-bar';
+      var pct = i / (count - 1);
+      var r = Math.round(60 + pct * (109 - 60));
+      var g = Math.round(60 + pct * (196 - 60));
+      var b = Math.round(60 + pct * (48 - 60));
+      bar.style.background = 'rgb(' + r + ',' + g + ',' + b + ')';
+      var h = 20 + Math.round(Math.random() * 80);
+      bar.style.height = h + '%';
+      bar.style.animationDelay = (Math.random() * 1.6).toFixed(2) + 's';
+      bar.style.animationDuration = (1.2 + Math.random() * 1.2).toFixed(2) + 's';
+      container.appendChild(bar);
+    }
+  })();
+</script>
+</body>
+</html>
